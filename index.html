@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Automated SOC & Incident Response System</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:#0b1220;
+    color:#00ffe0;
+}
+header{
+    background:#111827;
+    padding:40px;
+    text-align:center;
+}
+h1{
+    margin:0;
+}
+section{
+    padding:40px;
+}
+.card{
+    background:#111827;
+    padding:25px;
+    margin-bottom:40px;
+    border-left:5px solid #00ffe0;
+    box-shadow:0 0 15px rgba(0,255,224,0.2);
+}
+img{
+    width:100%;
+    max-width:900px;
+    border:2px solid #00ffe0;
+    margin-top:20px;
+}
+ul{
+    line-height:1.8;
+}
+footer{
+    text-align:center;
+    padding:20px;
+    background:#111827;
+}
+.highlight{
+    color:#ffffff;
+    font-weight:bold;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>⚡ Automated SOC & Incident Response System ⚡</h1>
+<p>By Hesham Abdelhamed</p>
+</header>
+
+<section>
+
+<div class="card">
+<h2>📌 Project Overview</h2>
+<p>
+This project simulates a real-world <span class="highlight">Security Operations Center (SOC)</span>.
+It receives attack events via webhook, enriches attacker IP data using Geo APIs,
+logs incidents into Google Sheets, and automatically blocks malicious IP addresses
+using Windows Firewall via a Flask API connected through ngrok.
+</p>
+</div>
+
+<div class="card">
+<h2>🌍 Live Attack Map Dashboard</h2>
+<p>Real-time visualization of attacker origins and attack paths.</p>
+<img src="images/dashboard.png">
+</div>
+
+<div class="card">
+<h2>📊 Incident Logging (Google Sheets)</h2>
+<p>All incoming attack events are logged automatically in Google Sheets.</p>
+<img src="images/sheet-alerts.png">
+</div>
+
+<div class="card">
+<h2>🛡 Blocked IP Logging</h2>
+<p>IPs that triggered malicious behavior are automatically blocked and logged.</p>
+<img src="images/sheet-blocked.png">
+</div>
+
+<div class="card">
+<h2>⚙️ n8n Workflow Automation</h2>
+<p>Webhook → Geo Enrichment → Conditional Logic → Auto Block → Logging.</p>
+<img src="images/n8n-workflow.png">
+</div>
+
+<div class="card">
+<h2>💻 Local Auto-Block Server (Flask)</h2>
+<p>Python-based API executing Windows Firewall rules using netsh commands.</p>
+<img src="images/cmd-flask.png">
+</div>
+
+<div class="card">
+<h2>🌐 Secure Tunnel (ngrok)</h2>
+<p>Secure communication between n8n Cloud and local machine.</p>
+<img src="images/cmd-ngrok.png">
+</div>
+
+<div class="card">
+<h2>🧪 Attack Simulation Test</h2>
+<p>Simulated attack from a VM triggering automated defense response.</p>
+<img src="images/cmd-test.png">
+</div>
+
+<div class="card">
+<h2>🔥 Key Features</h2>
+<ul>
+<li>Webhook-based attack intake</li>
+<li>Geo-location IP enrichment</li>
+<li>Conditional threat detection</li>
+<li>Automated firewall mitigation</li>
+<li>Cloud-to-local secure integration via ngrok</li>
+<li>Live attack visualization dashboard</li>
+</ul>
+</div>
+
+</section>
+
+<footer>
+© 2026 Hesham - Cyber Security Automation Project
+</footer>
+
+</body>
+</html>
